@@ -1,0 +1,19 @@
+{
+  "name": "livros-api",
+  "version": "1.0.0",
+  "description": "API REST de livros — Atividade Guiada Parte 1 (Web 2)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": ["express", "api", "crud", "livros"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
